@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Balaji Kokate – Node.js Backend & Full-Stack Developer</title>
-<meta name="claude:search" content="Personal portfolio website of Balaji Kokate, a Node.js backend and full-stack developer in Mumbai. Shows his skills, work history in insurance and fintech software, projects, education and contact details. Single-page developer portfolio or online resume with a light and dark theme.">
+<title>Balaji Kokate – Node.js Backend Developer</title>
+<meta name="claude:search" content="Personal portfolio website of Balaji Kokate, a Node.js backend developer in Mumbai who also builds React front ends. Shows his skills, work history in insurance and fintech software, projects, education and contact details. Single-page developer portfolio or online resume with a light and dark theme.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -73,6 +73,8 @@ h2{font:700 clamp(28px,4vw,40px)/1.1 var(--display);letter-spacing:-.02em;margin
 .proj h3{font:700 20px/1.25 var(--display);margin:0 0 10px}
 .proj p{margin:0 0 16px;font-size:16px}
 .proj .chips span{font:400 13px var(--mono);background:var(--bg)}
+.legend{color:var(--muted);font-size:15px;margin:-16px 0 24px}
+.chips span.fe{border-style:dashed;color:var(--muted)}
 .edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
 .edu h3{font:700 18px var(--display);margin:0}
 .edu p{margin:2px 0 0;color:var(--muted)}
@@ -96,7 +98,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="hero">
       <div>
         <h1>Balaji Kokate</h1>
-        <p class="role">Node.js backend and full-stack developer building APIs for insurance and fintech platforms.</p>
+        <p class="role">Backend developer building Node.js APIs for insurance and fintech platforms, with React on the front end.</p>
         <div class="cta">
           <a class="btn primary" href="#projects">See my projects</a>
           <a class="btn ghost" href="mailto:bkkokate9101@gmail.com">Email me</a>
@@ -106,13 +108,14 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
       <div class="req" aria-label="Profile summary shown as an API response">
         <div class="bar"><span>GET /developers/balaji</span><span class="ok">200 OK</span></div>
 <pre>{
-  <span class="k">"role"</span>: <span class="s">"Backend &amp; Full-Stack"</span>,
+  <span class="k">"role"</span>: <span class="s">"Backend Developer"</span>,
   <span class="k">"experience"</span>: <span class="s">"5+ years"</span>,
   <span class="k">"stack"</span>: [
     <span class="s">"Node.js"</span>, <span class="s">"Express.js"</span>,
     <span class="s">"TypeScript"</span>, <span class="s">"PostgreSQL"</span>
   ],
   <span class="k">"auth"</span>: [<span class="s">"JWT"</span>, <span class="s">"OAuth2"</span>, <span class="s">"RBAC"</span>],
+  <span class="k">"frontend"</span>: [<span class="s">"React"</span>, <span class="s">"Redux"</span>],
   <span class="k">"shift"</span>: <span class="s">"US night shift OK"</span>,
   <span class="k">"available"</span>: <span class="s">"immediately"</span>
 }</pre>
@@ -121,8 +124,8 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 
     <section id="about">
       <h2>About</h2>
-      <p class="about">I'm a backend-focused developer with 5+ years of software engineering experience, including 4+ years building scalable services, REST APIs and enterprise web apps. I work mostly in Node.js, Express.js, JavaScript (ES6+) and TypeScript, with PostgreSQL underneath.</p>
-      <p class="about">I've built JWT and OAuth authentication, multi-tenant role-based access, payment webhooks and CI/CD pipelines, and I connect those APIs to React front ends. I'm available right away and comfortable working US hours.</p>
+      <p class="about">I’m a backend-focused developer with 5+ years of software engineering experience, including 4+ years building REST APIs, authentication, payment webhooks and database layers in Node.js, Express.js and PostgreSQL, mostly for insurance and fintech platforms.</p>
+      <p class="about">I’ve built JWT and OAuth login, multi-tenant role-based access, Razorpay and OCR webhooks, and GitHub Actions pipelines with Jest and Supertest tests. I also build the React.js and Redux interfaces on top of those APIs, so I can take a feature from API to screen. I’m available right away and comfortable working US hours.</p>
     </section>
 
     <section id="skills">
@@ -168,14 +171,15 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 
     <section id="projects">
       <h2>Projects</h2>
+      <p class="legend">Solid tags are back-end skills used in the project. Dashed tags are front-end skills.</p>
       <div class="projects">
-        <article class="proj"><h3>AI PDF Document Q&amp;A Assistant</h3><p>Upload a PDF, and the Node.js backend extracts and chunks its text so you can ask questions and get answers grounded in the document.</p><div class="chips"><span>Node.js</span><span>Express</span><span>React</span><span>TypeScript</span><span>SQL</span><span>PostgreSQL</span><span>LLM APIs</span></div></article>
-        <article class="proj"><h3>Fleet Management: Policy Issuance &amp; Payment Backend</h3><p>REST services and database schemas for quotation, proposal, payment and policy issuance, with JWT auth, RBAC and idempotent Razorpay webhooks. Delivered ahead of schedule.</p><div class="chips"><span>Node.js</span><span>Express</span><span>TypeScript</span><span>SQL</span><span>PostgreSQL</span><span>Razorpay</span></div></article>
-        <article class="proj"><h3>Marketnode: Enterprise Web Platform</h3><p>Built and maintained a platform for a Singapore-based financial infrastructure client, with responsive React interfaces on Node.js and Express APIs and secure authentication.</p><div class="chips"><span>React</span><span>Node.js</span><span>Express</span><span>SQL</span><span>PostgreSQL</span><span>REST</span></div></article>
-        <article class="proj"><h3>RMS Motor Insurance (Oman)</h3><p>Async API integration with third-party OCR document verification for a motor insurance platform, cutting claims approval time by 35–40%.</p><div class="chips"><span>Node.js</span><span>Express</span><span>SQL</span><span>PostgreSQL</span><span>OCR</span><span>REST</span></div></article>
-        <article class="proj"><h3>TMF Policy Endorsement APIs</h3><p>Asynchronous REST APIs for policy endorsement and cancellation, cutting policy update turnaround by 40%.</p><div class="chips"><span>Node.js</span><span>Express</span><span>JavaScript ES6+</span><span>SQL</span><span>PostgreSQL</span><span>REST</span></div></article>
-        <article class="proj"><h3>FleetEdge: Fleet Management Platform</h3><p>Core backend CRUD services, role-based access control and real-time tracking workflows for an enterprise fleet management platform.</p><div class="chips"><span>Node.js</span><span>Express</span><span>SQL</span><span>PostgreSQL</span><span>RBAC</span><span>REST</span></div></article>
-        <article class="proj"><h3>Multi-Product Insurance Platform Rescue</h3><p>Debugged and refactored broken API contracts, async state flows and service boundaries across Motor, Health, Commercial Vehicle and Admin portals, restoring stability in 2 months.</p><div class="chips"><span>Node.js</span><span>Express</span><span>TypeScript</span><span>SQL</span><span>PostgreSQL</span><span>Redux</span><span>GitHub Actions</span></div></article>
+        <article class="proj"><h3>AI PDF Document Q&amp;A Assistant</h3><p>Built the backend that accepts PDF uploads, extracts and chunks the text, and sends the relevant chunks to an LLM API so answers stay grounded in the document. A React and TypeScript interface handles uploads and chat.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>TypeScript</span><span>REST APIs</span><span>PDF Parsing</span><span>LLM APIs</span><span>RAG</span><span class="fe">React.js</span></div></article>
+        <article class="proj"><h3>Fleet Management: Policy Issuance &amp; Payment Backend</h3><p>Built the REST services and PostgreSQL schemas behind the quotation, proposal, payment and policy issuance flow. Secured it with JWT and RBAC, and made Razorpay webhooks idempotent so repeated payment callbacks never create duplicate records. Delivered ahead of schedule.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>TypeScript</span><span>REST APIs</span><span>PostgreSQL</span><span>SQL</span><span>JWT</span><span>RBAC</span><span>Razorpay</span><span>Webhooks</span><span class="fe">React.js</span></div></article>
+        <article class="proj"><h3>Marketnode: Enterprise Web Platform</h3><p>Built and maintained the Node.js and Express.js REST APIs, secure authentication and structured data workflows behind a web platform for a Singapore-based financial infrastructure client.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>JavaScript ES6+</span><span>REST APIs</span><span>Authentication</span><span>SQL</span><span class="fe">React.js</span><span class="fe">SCSS</span></div></article>
+        <article class="proj"><h3>RMS Motor Insurance (Oman)</h3><p>Built asynchronous API integrations with a third-party OCR document verification service for a motor insurance platform, automating document checks and cutting claims approval time by 35–40%.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>JavaScript ES6+</span><span>Async/Await</span><span>REST APIs</span><span>OCR APIs</span><span>SQL</span><span>PostgreSQL</span></div></article>
+        <article class="proj"><h3>TMF Policy Endorsement APIs</h3><p>Built asynchronous REST APIs for policy endorsement and cancellation, cutting policy update turnaround by 40%.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>JavaScript ES6+</span><span>Async/Await</span><span>REST APIs</span><span>SQL</span><span>PostgreSQL</span></div></article>
+        <article class="proj"><h3>FleetEdge: Fleet Management Platform</h3><p>Built the core backend CRUD services, role-based access control and real-time tracking workflows for an enterprise fleet management platform, on relational SQL schemas.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>RBAC</span><span>SQL</span><span>PostgreSQL</span><span>Real-time tracking</span><span class="fe">React.js</span><span class="fe">Redux</span></div></article>
+        <article class="proj"><h3>Multi-Product Insurance Platform Rescue</h3><p>Debugged and refactored broken API contracts, async flows and service boundaries across the Motor, Health, Commercial Vehicle and Admin portals, stabilizing production within 2 months. Added GitHub Actions CI/CD with Jest and Supertest tests.</p><div class="chips"><span>Node.js</span><span>Express.js</span><span>TypeScript</span><span>REST APIs</span><span>Debugging</span><span>Jest</span><span>Supertest</span><span>GitHub Actions</span><span class="fe">React.js</span><span class="fe">Redux</span></div></article>
       </div>
     </section>
 
